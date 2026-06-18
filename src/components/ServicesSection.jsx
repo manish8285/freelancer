@@ -1,3 +1,10 @@
+import customWebsite from "../img/customwebsite.png";
+import ecommerceImg from "../img/ecommerce.png";
+import singlePageApp from "../img/singlepageapp.png";
+import apiIntegration from "../img/apiintegration.png";
+import performanceSeo from "../img/performanceseo.png";
+import supportImg from "../img/support.png";
+
 function ServicesSection() {
 	return (
 		<div id="services" className="section relative pt-20 pb-8 md:pt-16 md:pb-0 bg-white">
@@ -16,7 +23,7 @@ function ServicesSection() {
 				<div className="grid grid-cols-1 gap-8 text-center sm:grid-cols-2 lg:grid-cols-3 auto-rows-fr">
 					<div className="wow fadeInUp" data-wow-duration="1s">
 						<div className="flex h-full min-h-[220px] w-full flex-col items-center justify-start px-6 py-8 sm:px-8 lg:px-10 bg-gray-50 border-b border-gray-100 transform transition duration-300 ease-in-out hover:-translate-y-2">
-							<img src="src/img/customwebsite.png" alt="custom website" className="mx-auto mb-2 w-10 h-10" />
+							<img src={customWebsite} alt="custom website" className="mx-auto mb-2 w-10 h-10" />
 							<h3 className="text-lg leading-normal mb-2 font-semibold text-black">Custom Websites</h3>
 							<p className="text-gray-500 flex-1">Responsive websites tailored to your brand and goals.</p>
 						</div>
@@ -24,7 +31,7 @@ function ServicesSection() {
 
 					<div className="wow fadeInUp" data-wow-duration="1s" data-wow-delay=".1s">
 						<div className="flex h-full min-h-[220px] w-full flex-col items-center justify-start px-6 py-8 sm:px-8 lg:px-10 bg-gray-50 border-b border-gray-100 transform transition duration-300 ease-in-out hover:-translate-y-2">
-							<img src="src/img/ecommerce.png" alt="ecommerce" className="mx-auto mb-2 w-10 h-10" />
+							<img src={ecommerceImg} alt="ecommerce" className="mx-auto mb-2 w-10 h-10" />
 							<h3 className="text-lg leading-normal mb-2 font-semibold text-black">E‑commerce</h3>
 							<p className="text-gray-500 flex-1">Store setup, payment integration, and product workflows.</p>
 						</div>
@@ -32,7 +39,7 @@ function ServicesSection() {
 
 					<div className="wow fadeInUp" data-wow-duration="1s" data-wow-delay=".3s">
 						<div className="flex h-full min-h-[220px] w-full flex-col items-center justify-start px-6 py-8 sm:px-8 lg:px-10 bg-gray-50 border-b border-gray-100 transform transition duration-300 ease-in-out hover:-translate-y-2">
-							<img src="src/img/singlepageapp.png" alt="spa" className="mx-auto mb-2 w-10 h-10" />
+							<img src={singlePageApp} alt="spa" className="mx-auto mb-2 w-10 h-10" />
 							<h3 className="text-lg leading-normal mb-2 font-semibold text-black">Single Page Apps / React</h3>
 							<p className="text-gray-500 flex-1">Modern SPAs with React, Next.js and client-side routing.</p>
 						</div>
@@ -40,7 +47,7 @@ function ServicesSection() {
 
 					<div className="wow fadeInUp" data-wow-duration="1s">
 						<div className="flex h-full min-h-[220px] w-full flex-col items-center justify-start px-6 py-8 sm:px-8 lg:px-10 bg-gray-50 border-b border-gray-100 transform transition duration-300 ease-in-out hover:-translate-y-2">
-							<img src="src/img/apiintegration.png" alt="ecommerce" className="mx-auto mb-2 w-10 h-10" />
+							<img src={apiIntegration} alt="api integration" className="mx-auto mb-2 w-10 h-10" />
 							<h3 className="text-lg leading-normal mb-2 font-semibold text-black">API Integrations</h3>
 							<p className="text-gray-500 flex-1">Connect third‑party APIs, build REST/GraphQL backends.</p>
 						</div>
@@ -48,7 +55,7 @@ function ServicesSection() {
 
 					<div className="wow fadeInUp" data-wow-duration="1s" data-wow-delay=".1s">
 						<div className="flex h-full min-h-[220px] w-full flex-col items-center justify-start px-6 py-8 sm:px-8 lg:px-10 bg-gray-50 border-b border-gray-100 transform transition duration-300 ease-in-out hover:-translate-y-2">
-							<img src="src/img/performanceseo.png" alt="ecommerce" className="mx-auto mb-2 w-10 h-10" />
+							<img src={performanceSeo} alt="performance and seo" className="mx-auto mb-2 w-10 h-10" />
 							<h3 className="text-lg leading-normal mb-2 font-semibold text-black">Performance & SEO</h3>
 							<p className="text-gray-500 flex-1">Site speed, accessibility, and SEO best practices to improve discovery.</p>
 						</div>
@@ -56,7 +63,7 @@ function ServicesSection() {
 
 					<div className="wow fadeInUp" data-wow-duration="1s" data-wow-delay=".3s">
 						<div className="flex h-full min-h-[220px] w-full flex-col items-center justify-start px-6 py-8 sm:px-8 lg:px-10 bg-gray-50 border-b border-gray-100 transform transition duration-300 ease-in-out hover:-translate-y-2">
-							<img src="src/img/support.png" alt="ecommerce" className="mx-auto mb-2 w-10 h-10" />
+							<img src={supportImg} alt="support" className="mx-auto mb-2 w-10 h-10" />
 							<h3 className="text-lg leading-normal mb-2 font-semibold text-black">Maintenance & Support</h3>
 							<p className="text-gray-500 flex-1">Ongoing updates, monitoring, and feature iterations.</p>
 						</div>
