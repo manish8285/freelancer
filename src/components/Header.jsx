@@ -5,7 +5,7 @@ function Header() {
         <div className="container xl:max-w-6xl mx-auto px-4">
           <div className="lg:flex lg:justify-between">
           	<div className="flex justify-between">
-	            <div className="mx-w-10 text-4xl font-bold capitalize text-gray-900 flex items-center">Tailone</div>
+	            <div className="mx-w-10 text-4xl font-bold capitalize text-gray-900 flex items-center">Web Developer</div>
 	          
 	            <div className="flex flex-row items-center py-4 lg:py-0">
 	              <div className="relative text-gray-900 hover:text-black block lg:hidden">

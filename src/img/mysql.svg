@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+  <title>MySQL</title>
+  <g fill="none" fill-rule="evenodd">
+    <circle cx="32" cy="32" r="30" fill="#00758F"/>
+    <path d="M18 36c6-8 14-10 22-8-6 6-8 12-22 8z" fill="#00607A"/>
+  </g>
+</svg>
